@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ss_primary">#16A34A</color>
+    <color name="ss_primary_variant">#15803D</color>
+    <color name="ss_accent">#F97316</color>
+    <color name="ss_bg">#FFFFFF</color>
+    <color name="ss_text">#111111</color>
+    <color name="ss_muted">#6B7280</color>
+    <color name="ss_primary_light">#22C55E</color>
+    <color name="ss_primary_dark">#0F8A3D</color>
+    <color name="ss_card">#FFFFFFFF</color>
+    <color name="ss_input_bg">#F9FAFB</color>
+    <color name="ss_border">#E5E7EB</color>
+    <color name="ss_divider">#ECEFF3</color>
+    <color name="ss_chip_bg">#F8FAFC</color>
+    <color name="ss_avatar_bg">#E8F7EB</color>
+    <color name="ss_supplier_avatar_bg">#F1F3F5</color>
+    <color name="ss_star">#F6C542</color>
+    <color name="ss_skeleton">#EEF2F6</color>
+    <color name="ss_category_text">#24364F</color>
+    <color name="ss_category_icon_bg">#F3F5F8</color>
+    <color name="ss_category_border">#E9EDF2</color>
+    <color name="ss_drawer_text">#4B5565</color>
+    <color name="ss_drawer_icon">#9AA3B2</color>
+    <color name="ss_drawer_active_bg">#E7F4EC</color>
+</resources>

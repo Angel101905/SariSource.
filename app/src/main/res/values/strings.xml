@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SariSource</string>
+    <string name="google_maps_key">REPLACE_WITH_MAPS_API_KEY</string>
+    <string name="retailer_portal">Retailer Portal</string>
+    <string name="supplier_portal">Supplier Portal</string>
+    <string name="retailer_store">Retailer Store</string>
+</resources>
